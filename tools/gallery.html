@@ -1,0 +1,24 @@
+<body style="margin:0;background:#8fa1ad"><canvas width="1440" height="1440"></canvas><script type="module">
+import * as T from 'three'
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js'
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(200,168)
+const ctx=document.querySelector('canvas').getContext('2d'), g=r.getContext();console.log(g.getParameter(g.getExtension('WEBGL_debug_renderer_info').UNMASKED_RENDERER_WEBGL))
+const l=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
+let i=0
+for(let {id} of await (await fetch('/models.json')).json()){
+let m=await l.loadAsync('/assets/'+id+'.glb')
+for(let obj of id==='cars14'?m.scene.children.map(x=>x):[m.scene]){
+let s=new T.Scene(),cam=new T.PerspectiveCamera(32,200/168,.01,50000),sun=new T.DirectionalLight(0xfff9ed,2.4);sun.position.set(3,5,4);s.background=new T.Color(0x8fa1ad);s.add(sun,new T.HemisphereLight(0xffffff,0xf0e0d8,1.8),obj)
+if(m.animations.length){let mixer=new T.AnimationMixer(m.scene);mixer.clipAction(m.animations.find(a=>a.name.match(/walk/i))||m.animations[0]).play();mixer.update(.21)}
+s.updateMatrixWorld(true)
+let b=new T.Box3().setFromObject(obj,true),c=b.getCenter(new T.Vector3()),d=b.getSize(new T.Vector3()),len=Math.max(...d.toArray())
+console.log(id,obj.name,d.toArray().map(x=>x.toFixed(2)).join(','),c.toArray().map(x=>x.toFixed(2)).join(','),m.animations.map(x=>x.name).join('|').slice(0,300))
+cam.position.set(.76,.48,1.92).multiplyScalar(len).add(c);cam.lookAt(c)
+r.render(s,cam)
+let x=i%7*205,y=Math.floor(i/7)*200;ctx.drawImage(r.domElement,x,y);ctx.fillStyle='#111';ctx.font='16px Arial';ctx.fillText(id+' '+obj.name.slice(0,12)+' '+r.info.render.calls,x,y+187)
+i++
+}
+}
+document.title='done'
+</script>

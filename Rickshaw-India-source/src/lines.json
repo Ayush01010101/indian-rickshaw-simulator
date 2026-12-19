@@ -1,0 +1,122 @@
+[
+  {
+    "id": "v01",
+    "caption": "Abe dhakkan, indicator tera baap dega kya?",
+    "hindi": "अबे ढक्कन! इंडिकेटर तेरा बाप देगा क्या?",
+    "hard": false
+  },
+  {
+    "id": "v02",
+    "caption": "Oye hero, bumper se bumper kyun chipak raha hai?",
+    "hindi": "ओए हीरो! बम्पर से बम्पर क्यों चिपक रहा है?",
+    "hard": false
+  },
+  {
+    "id": "v03",
+    "caption": "Ae bhidu, khujli hai kya takkar maarne ki?",
+    "hindi": "ए भिड़ू! खुजली है क्या टक्कर मारने की?",
+    "hard": false
+  },
+  {
+    "id": "v04",
+    "caption": "Abe saale, kal hi paint karaya tha!",
+    "hindi": "अबे साले! कल ही पेंट कराया था!",
+    "hard": false
+  },
+  {
+    "id": "v05",
+    "caption": "Abe, brake ke paise alag lagte hain kya?",
+    "hindi": "अबे! ब्रेक के पैसे अलग लगते हैं क्या?",
+    "hard": false
+  },
+  {
+    "id": "v06",
+    "caption": "Abe chutiye, sadak tere baap ki hai kya?",
+    "hindi": "अबे चूतिये! सड़क तेरे बाप की है क्या?",
+    "hard": true
+  },
+  {
+    "id": "v07",
+    "caption": "Bhosdike, poora bumper tod diya!",
+    "hindi": "भोसड़ीके! पूरा बम्पर तोड़ दिया!",
+    "hard": true
+  },
+  {
+    "id": "v08",
+    "caption": "Abe gadhe, licence kahan se khareeda?",
+    "hindi": "अबे गधे! लाइसेंस कहाँ से खरीदा?",
+    "hard": true
+  },
+  {
+    "id": "v09",
+    "caption": "Saale, auto chala raha hai ya bulldozer?",
+    "hindi": "साले! ऑटो चला रहा है या बुलडोज़र?",
+    "hard": true
+  },
+  {
+    "id": "v10",
+    "caption": "Abe chomu, ab garage ka bill tu bharega!",
+    "hindi": "अबे चोमू! अब गैराज का बिल तू भरेगा!",
+    "hard": true
+  },
+  {
+    "id": "p01",
+    "caption": "Aye rickshaw wale, pair hai mera!",
+    "hindi": "ए रिक्शा वाले! पैर है मेरा!",
+    "hard": false
+  },
+  {
+    "id": "p02",
+    "caption": "Abe oye, footpath bhi le le tu!",
+    "hindi": "अबे ओए! फुटपाथ भी ले ले तू!",
+    "hard": false
+  },
+  {
+    "id": "p03",
+    "caption": "Ae bhai, dekh ke chala na, yaar!",
+    "hindi": "ए भाई! देख के चला ना यार!",
+    "hard": false
+  },
+  {
+    "id": "p04",
+    "caption": "Abe, aankhein ghar pe chhod aaya kya?",
+    "hindi": "अबे! आँखें घर पे छोड़ आया क्या?",
+    "hard": false
+  },
+  {
+    "id": "p05",
+    "caption": "Ae shaane, zara sambhaal ke!",
+    "hindi": "ए शाणे! ज़रा संभाल के!",
+    "hard": false
+  },
+  {
+    "id": "p06",
+    "caption": "Abe saale, jaan lega kya meri?",
+    "hindi": "अबे साले! जान लेगा क्या मेरी?",
+    "hard": true
+  },
+  {
+    "id": "p07",
+    "caption": "O chutiye, main koi speed breaker hoon kya?",
+    "hindi": "ओ चूतिये! मैं कोई स्पीड ब्रेकर हूँ क्या?",
+    "hard": true
+  },
+  {
+    "id": "p08",
+    "caption": "Abe pagal hai kya? Upar chadha de seedha!",
+    "hindi": "अबे पागल है क्या? ऊपर चढ़ा दे सीधा!",
+    "hard": true
+  },
+  {
+    "id": "p09",
+    "caption": "Saale, poori Mumbai mein mujhse hi takrana tha?",
+    "hindi": "साले! पूरी मुंबई में मुझसे ही टकराना था?",
+    "hard": true
+  },
+  {
+    "id": "p10",
+    "caption": "Abe gadhe, horn bajane se sadak teri ho gayi?",
+    "hindi": "अबे गधे! हॉर्न बजाने से सड़क तेरी हो गई?",
+    "hard": true
+  }
+]
