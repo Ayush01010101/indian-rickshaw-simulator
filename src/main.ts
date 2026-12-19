@@ -1,4 +1,5 @@
 import './style.css'
+import { inject } from '@vercel/analytics'
 import {
   createElement,
   ArrowLeft,
@@ -21,6 +22,9 @@ import type { Game } from './game'
 import { Sound } from './audio'
 import { keys } from './input'
 import { clamp, pi } from './network'
+
+if (import.meta.env.PROD) inject()
+
 const icons = {
   Play,
   ChevronsRight,
